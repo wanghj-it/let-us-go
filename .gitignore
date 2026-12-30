@@ -1,0 +1,20 @@
+# 依赖与虚拟环境
+.venv/
+__pycache__/
+*.pyc
+
+# 密钥（本地 .env 含 API 密钥，不入库）
+.env
+
+# IDE
+.idea/
+
+# 本地存档
+saves/
+
+# 开发过程截图
+.scratch/preview/
+
+# 系统文件
+Thumbs.db
+.DS_Store
